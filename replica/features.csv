@@ -1,0 +1,26 @@
+feature,area,priority,original,clone,notes
+Grant camera and location permissions with a clear explainer,onboarding,must,yes,partial,"M1 code written, never compiled or run. S01 explainer, request, open-settings button"
+Live camera preview,camera,must,yes,partial,"M1 code written, never compiled or run. CameraX Preview"
+Take a photo with the shutter,camera,must,yes,partial,"M1 code written, never compiled or run. ImageCapture, rotate upright, save"
+Switch front and rear camera,camera,must,yes,partial,"M1 code written, never compiled or run. toggle in CameraScreen"
+Show GPS accuracy and fix state on screen,location,must,yes,partial,"M1 code written, never compiled or run. AccuracyChip, fixes older than 30 s count as no fix"
+Stamp with latitude and longitude,stamp,must,yes,partial,"M1 code written, never compiled or run. classic template, null-safe"
+Stamp with street address from reverse geocoding,stamp,must,yes,no,
+Stamp with date and time,stamp,must,yes,partial,"M1 code written, never compiled or run. local time with GMT offset"
+Save stamped image to device storage,storage,must,yes,partial,"M1 code written, never compiled or run. MediaStore Pictures/GpsStamp"
+Mini map thumbnail in the stamp,stamp,should,yes,no,needs official map API key
+Toggle which items the stamp shows,settings,should,yes,no,
+24-hour clock option,settings,should,yes,no,
+Custom footer text,settings,should,yes,no,
+Flash and grid and timer,camera,should,yes,no,
+Gallery grouped by date,gallery,should,yes,no,
+Share via system share sheet,sharing,should,yes,no,
+Delete a capture,gallery,should,yes,no,
+Write coordinates and time into photo EXIF,storage,could,yes,no,
+Altitude and compass heading in the stamp,stamp,could,yes,no,
+Preset templates (4) and custom builder,templates,could,yes,no,design your own templates
+Video recording with burned-in overlay,video,could,yes,no,large; decide scope
+Company logo or watermark,branding,could,yes,no,
+Ads,monetisation,could,yes,skip,not part of the product to learn from
+In-app purchases and subscription,monetisation,could,yes,skip,not needed for an experiment
+Cloud backup or account,sync,could,unknown,skip,listings say on-device; unverified
